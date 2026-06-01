@@ -3,6 +3,5 @@ Buy the drawerClean the code
 Master Python!
 Clean the bagAdd lastly
 Make a burrow
-Add a new todo
-last todo
 
+Beams
